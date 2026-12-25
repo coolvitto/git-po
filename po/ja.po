@@ -4918,7 +4918,7 @@ msgid ""
 "    git commit --allow-empty\n"
 "\n"
 msgstr ""
-"前回の cherry-pick は、競合解決の結果として空になりました。\n"
+"前回の cherry-pick は空になっています。競合解決が原因の可能性があります。\n"
 "それでもコミットする場合は、次を使用してください :\n"
 "\n"
 "    git commit --allow-empty\n"
@@ -14994,7 +14994,7 @@ msgstr "サブモジュールパス '%s': '%s' にリベースしました\n"
 
 #, c-format
 msgid "Submodule path '%s': merged in '%s'\n"
-msgstr "サブモジュールパス '%s': '%s' にマージしました\n"
+msgstr "サブモジュールパス '%s': '%s' をマージしました\n"
 
 #, c-format
 msgid "Submodule path '%s': '%s %s'\n"
